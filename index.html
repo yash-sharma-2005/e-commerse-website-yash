@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, intial-scale=1.0">
+   <title>RedStore | Ecommerce Website Design</title>
+   <link rel="stylesheet" href="style.css">
+   <!-- Correct Google Fonts link -->
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css"> -->
+</head>
+
+<body>
+
+   <!-- Header -->
+   <div class="header">
+      <div class="container">
+         <div class="navbar">
+            <div class="logo">
+               <img src="logo.png" width="125px" alt="Logo">
+            </div>
+            <nav>
+               <ul id="menuItems">
+                  <li><a href="#">Home</a></li>
+                  <li><a href="#">Product</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Contact</a></li>
+                  <li><a href="#">Account</a></li>
+               </ul>
+            </nav>
+            <img src="cart.png" width="30px" height="30px" alt="Cart" class="cart-icon">
+            <img src="menu.png" class="menu-icon" oneclick="menutog()">
+         </div>
+
+         <!-- Hero Section -->
+         <div class="row">
+            <div class="col-2">
+               <h1>Give Your Workout<br> A NEW Style</h1>
+               <p>Success isn't always about greatness. It's about consistency.<br>
+                  Consistent hard work gains success. Greatness will come.</p>
+               <a href="#" class="btn">Explore Now &#8594;</a>
+            </div>
+            <div class="col-2">
+               <img src="image1.png" alt="Workout Image">
+            </div>
+         </div>
+      </div>
+   </div>
+
+   <!-- Featured Categories -->
+   <div class="categories">
+      <div class="small-container">
+         <div class="row">
+            <div class="col-3">
+               <img src="category-1.jpg">
+            </div>
+            <div class="col-3">
+               <img src="category-2.jpg">
+            </div>
+            <div class="col-3">
+               <img src="category-3.jpg">
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- Featured Categories -->
+   <div class="small-container">
+      <h2 class="title">Featured products</h2>
+      <div class="row">
+         <div class="col-4">
+            <img src="product-1.jpg">
+            <h4>Red Printed T-shirt</h4>
+            <div class="rating">
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star-o"></i>
+            </div>
+            <p>$50.00</p>
+         </div>
+         <div class="col-4">
+            <img src="product-2.jpg">
+            <h4>Red Printed T-shirt</h4>
+            <div class="rating">
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star-half-o"></i>
+               <i class="fa fa-star-o"></i>
+            </div>
+            <p>$50.00</p>
+         </div>
+         <div class="col-4">
+            <img src="product-3.jpg">
+            <h4>Red Printed T-shirt</h4>
+            <div class="rating">
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star-half-o"></i>
+            </div>
+            <p>$50.00</p>
+         </div>
+         <div class="col-4">
+            <img src="product-4.jpg">
+            <h4>Red Printed T-shirt</h4>
+            <div class="rating">
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star-o"></i>
+            </div>
+            <p>$50.00</p>
+         </div>
+      </div>
+   </div>
+   <h2 class="title">Latest Products</h2>
+   <div class="small-container">
+      <div class="row">
+         <div class="col-4">
+            <img src="product-5.jpg">
+            <h4>Red Printed T-shirt</h4>
+            <div class="rating">
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star-o"></i>
+            </div>
+            <p>$50.00</p>
+         </div>
+         <div class="col-4">
+            <img src="product-6.jpg">
+            <h4>Red Printed T-shirt</h4>
+            <div class="rating">
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star-half-o"></i>
+               <i class="fa fa-star-o"></i>
+            </div>
+            <p>$50.00</p>
+         </div>
+         <div class="col-4">
+            <img src="product-7.jpg">
+            <h4>Red Printed T-shirt</h4>
+            <div class="rating">
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star-half-o"></i>
+            </div>
+            <p>$50.00</p>
+         </div>
+         <div class="col-4">
+            <img src="product-8.jpg">
+            <h4>Red Printed T-shirt</h4>
+            <div class="rating">
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star">★</i>
+               <i class="fa fa-star-o"></i>
+            </div>
+            <p>$50.00</p>
+         </div>
+         <div class="small-container">
+            <div class="row">
+               <div class="col-4">
+                  <img src="product-9.jpg">
+                  <h4>Red Printed T-shirt</h4>
+                  <div class="rating">
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star-o"></i>
+                  </div>
+                  <p>$50.00</p>
+               </div>
+               <div class="col-4">
+                  <img src="product-10.jpg">
+                  <h4>Red Printed T-shirt</h4>
+                  <div class="rating">
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star-half-o"></i>
+                     <i class="fa fa-star-o"></i>
+                  </div>
+                  <p>$50.00</p>
+               </div>
+               <div class="col-4">
+                  <img src="product-11.jpg">
+                  <h4>Red Printed T-shirt</h4>
+                  <div class="rating">
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star-half-o"></i>
+                  </div>
+                  <p>$50.00</p>
+               </div>
+               <div class="col-4">
+                  <img src="product-12.jpg">
+                  <h4>Red Printed T-shirt</h4>
+                  <div class="rating">
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star-o"></i>
+                  </div>
+                  <p>$50.00</p>
+               </div>
+
+            </div>
+         </div>
+         <!-----offer---->
+         <div class="offer">
+            <div class="small-container">
+               <div class="row">
+                  <div class="col">
+                     <img src="exclusive.png" class="offer-img">
+                  </div>
+                  <div class="col-2">
+                     <p>Exclusively Available on RedStore</p>
+                     <h1>Smart Ban 4</h1>
+                     <small>The Mi Smart Bond 4 Features a 39.9% larger
+                        (than Mi Band 3) AMOLED color Full-touch display with adjustable brightness, so everthing is
+                        clear as
+                        be.</small><br>
+                     <a href="" class="btn">Buy Now &#8594;</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <!------testimonial------->
+         <div class="testimonial">
+            <div class="small-container">
+               <div class="row">
+                  <div class="col-3">
+                     <i class="fa fa-quote-left"></i>
+                     <p>Lorem Ipsum is simply Dummy text of the printing
+                        and typesetting industry. Lorem Ipsum has been
+                        industry's standard dummy text ever </p>
+                     <div class="rating">
+                        <i class="fa fa-star">★</i>
+                        <i class="fa fa-star">★</i>
+                        <i class="fa fa-star">★</i>
+                        <i class="fa fa-star">★</i>
+                        <i class="fa fa-star-o"></i>
+                     </div>
+                  </div>
+                  <img src="user-1.png">
+                  <h3>Sean Parker</h3>
+               </div>
+               <div class="col-3">
+                  <i class="fa fa-quote-left"></i>
+                  <p>Lorem Ipsum is simply Dummy text of the printing
+                     and typesetting industry. Lorem Ipsum has been
+                     industry's standard dummy text ever </p>
+                  <div class="rating">
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star">★</i>
+                     <i class="fa fa-star-o"></i>
+                  </div>
+               </div>
+               <img src="user-2.png">
+               <h3>mike smith</h3>
+            </div>
+            <div class="col-3">
+               <i class="fa fa-quote-left"></i>
+               <p>Lorem Ipsum is simply Dummy text of the printing
+                  and typesetting industry. Lorem Ipsum has been
+                  industry's standard dummy text ever </p>
+               <div class="rating">
+                  <i class="fa fa-star">★</i>
+                  <i class="fa fa-star">★</i>
+                  <i class="fa fa-star">★</i>
+                  <i class="fa fa-star">★</i>
+                  <i class="fa fa-star-o"></i>
+               </div>
+            </div>
+            <img src="user-3.png">
+            <h3>Mabel joe</h3>
+         </div>
+      </div>
+   </div>
+   <!--------brands-------->
+   <div class="brands">
+      <div class="small-container">
+         <div class="row">
+            <div class="col-5">
+               <img src="logo-godrej.png">
+            </div>
+            <div class="col-5">
+               <img src="logo-oppo.png">
+            </div>
+            <div class="col-5">
+               <img src="logo-coca-cola.png">
+            </div>
+            <div class="col-5">
+               <img src="logo-paypal.png">
+            </div>
+            <div class="col-5">
+               <img src="logo-philips.png">
+            </div>
+         </div>
+      </div>
+   </div>
+
+   <!----------footer------->
+   <div class="footer">
+      <div class="container">
+         <div class="row">
+            <div class="footer-col-1">
+               <h3>Download our App</h3>
+               <p>Download App for Android and ios mobile phone.</p>
+               <div class="app-logo">
+                  <img src="play-store.png">
+                  <img src="app-store.png">
+               </div>
+            </div>
+            <div class="footer-col-2">
+               <img src="logo-white.png">
+               <p>our purpose Is To Sustainably makes the Pleasure Android
+                  Benefits of sports Accessible to the Many.</p>
+            </div>
+            <div class="footer-col-3">
+               <h3>Follow us</h3>
+               <ul>
+                  <li>Facebook</li>
+                  <li>Twitter</li>
+                  <li>Instagram</li>
+                  <li>Youtube</li>
+               </ul>
+            </div>
+         </div>
+         <hr>
+         <p class="copyright">Copyright 2020 - Easy Tutorials</p>
+      </div>
+   </div>
+   <!-------js for toggle menu------>
+   <script>
+      var MenuItems = document.getElementById("MenuItems");
+
+      menuItems.style.maxheight = "0px";
+
+      function menutoggle() {
+         if (MenuItems.style.maxHeight == "0px") {
+            menuItems.style.maxheight = "200px";
+         }
+         else {
+            MenuItems.style.maxheight = "0px";
+         }
+      }
+   </script>
+</body>
+
+</html>
